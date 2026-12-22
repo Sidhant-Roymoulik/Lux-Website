@@ -4,7 +4,7 @@
 #
 
 app = 'lux-chess'
-primary_region = 'ord'
+primary_region = 'iad'
 
 [build]
 
